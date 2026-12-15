@@ -136,7 +136,7 @@ body.menu-open #navbar {
    CONTACT BUTTON
 ======================================== */
 
-.navbar-contact {
+.contact-button {
     display: inline-flex;
     align-items: center;
     gap: 0.75rem;
@@ -153,19 +153,19 @@ body.menu-open #navbar {
         box-shadow var(--transition-fast);
 }
 
-.navbar-contact span {
+.contact-button span {
     font-size: 1rem;
     transition: transform var(--transition-fast);
 }
 
-.navbar-contact:hover,
+.contact-button:hover,
 .navbar-contact.active {
     background: var(--primary-fill);
     color: var(--on-accent);
     box-shadow: 0 0 20px var(--cyan-glow);
 }
 
-.navbar-contact:hover span {
+.contact-button:hover span {
     transform: translate(3px, -3px);
 }
 
@@ -384,7 +384,7 @@ body.menu-open #navbar {
         width: 32px;
     }
 
-    .navbar-contact {
+    .contact-button {
         justify-content: center;
         min-height: 48px;
     }
